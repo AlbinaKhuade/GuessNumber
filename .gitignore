@@ -1,0 +1,13 @@
+# Файлы IDE
+.idea/
+*.iml
+
+# Логи и временные файлы
+*.log
+__pycache__/
+.pytest_cache/
+
+# Виртуальное окружение
+venv/
+.venv/
+env/
